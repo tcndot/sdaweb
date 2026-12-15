@@ -1,8 +1,8 @@
 ---
 layout: post
 title: कुलासी लिंक ड्रेन पर नई सड़क से बढ़ सकती हैं जमीन और प्रॉपर्टी की कीमतें
-date: 2024-01-02
-permalink: /blogs/kulasi-link-drain-road-bahadurgarh-property-prices-02-jan-24
+date: 2026-12-15
+permalink: /blogs/kulasi-link-drain-road-bahadurgarh-property-prices-15-dec-26
 excerpt: झज्जर के कुलासी लिंक ड्रेन पर 5.18 किमी सड़क से बहादुरगढ़, सांखोल और बराही क्षेत्र की कनेक्टिविटी बेहतर हो सकती है। जानिए आसपास की प्रॉपर्टी पर इसका संभावित असर।
 author: Staff
 image: /assets/posts/kulasi-link-drain-road-property-prices.jpg
