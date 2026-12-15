@@ -5,8 +5,8 @@ date: 2026-12-10
 permalink: /blogs/signature-global-delhi-land-bid-10-dec-26
 excerpt: पश्चिमी दिल्ली में 190 एकड़ जमीन के लिए ₹1,284 करोड़ की बोली सफल हुई। यहां ₹1.5 करोड़ से ₹2 करोड़ कीमत वाले मध्यम आय वर्ग के घर विकसित करने की योजना है।
 author: Staff
-image: /assets/blogs/signature-global-delhi-land-bid.jpg
-favicon: /assets/blogs/signature-global-delhi-land-bid.jpg
+image: /assets/posts/signature-global-delhi-land-bid.jpg
+favicon: /assets/posts/signature-global-delhi-land-bid.jpg
 tags: [delhi, real-estate, housing, land-pooling]
 published: true
 ---
