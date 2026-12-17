@@ -6,7 +6,7 @@ permalink: /blogs/imt-kharkhoda-kannonda-khairpur-land-prices-17-dec-26
 excerpt: IMT Kharkhoda और Maruti Suzuki के विस्तार से आसपास के गांवों में आवासीय, व्यावसायिक और कृषि भूमि की मांग बढ़ने की संभावना है। जानिए Kannonda और Khairpur पर इसका संभावित असर।
 author: Staff
 image: /assets/posts/imt-kharkhoda-land-prices.jpg
-favicon: /assets/logo4favicon.png
+favicon: /assets/posts/imt-kharkhoda-land-prices.jpg
 tags: [imt-kharkhoda, kannonda, khairpur, real-estate]
 published: true
 ---
